@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09120e" />
+  <title>Smart Plant &amp; Greenhouse Monitoring System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Login View -->
+  <main id="login-view" class="auth-shell">
+    <section class="auth-card">
+      <div class="brand-mark">
+        <span class="brand-icon" aria-hidden="true">🌿</span>
+        <div>
+          <p class="brand-kicker">SMART AGRICULTURE</p>
+          <h1>Smart Plant &amp; Greenhouse</h1>
+          <p class="subtitle">Monitoring &amp; Automation Dashboard</p>
+        </div>
+      </div>
+
+      <form id="login-form" class="auth-form">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" required placeholder="admin" />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="••••••••" />
+        </div>
+        <p id="login-error" class="error-banner hidden" role="alert"></p>
+        <button type="submit" id="login-btn" class="btn btn-primary btn-full">Sign In <span aria-hidden="true">→</span></button>
+      </form>
+
+      <p class="auth-hint">Sign in to view your greenhouse environment.</p>
+    </section>
+  </main>
+
+  <!-- Dashboard View -->
+  <div id="dashboard-view" class="app-shell hidden">
+    <header class="topbar">
+      <div class="topbar-left">
+        <span class="brand-icon" aria-hidden="true">🌱</span>
+        <div class="brand-copy">
+          <p class="brand-kicker">SMART AGRICULTURE / CONTROL CENTER</p>
+          <h1>Smart Plant <span>&amp; Greenhouse</span></h1>
+          <div class="meta-row">
+            <span id="device-status-pill" class="status-pill offline">
+              <span class="dot"></span>
+              <span id="device-status-text">ESP32 Offline</span>
+            </span>
+            <span class="last-update">Last data update: <strong id="last-update-time">Never</strong> <span id="last-update-ago" class="muted"></span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <nav class="top-nav" aria-label="Dashboard sections">
+          <a class="nav-link active" href="#overview">Overview</a>
+          <a class="nav-link" href="#analytics">Analytics</a>
+          <a class="nav-link" href="#monitoring">Monitoring</a>
+        </nav>
+        <button id="sim-toggle-btn" class="btn btn-secondary" type="button" title="Toggle built-in virtual ESP32 telemetry">Start ESP32 Simulator</button>
+        <span class="user-badge">Signed in as <strong id="current-user">admin</strong></span>
+        <button id="logout-btn" class="btn btn-danger-outline" type="button">Logout</button>
+      </div>
+    </header>
+
+    <main class="dashboard-grid" id="overview">
+      <section class="main-columns" aria-label="Greenhouse overview">
+        <!-- Left column: current sensor conditions and alerts -->
+        <div class="left-column">
+          <section class="card conditions-panel" aria-label="Current sensor conditions">
+            <div class="card-header">
+              <div>
+                <p class="eyebrow">LIVE ENVIRONMENT</p>
+                <h2>Current Conditions</h2>
+              </div>
+              <span class="live-indicator"><i></i> Live</span>
+            </div>
+            <div class="sensor-mini-grid">
+              <article class="sensor-card" id="card-temp">
+                <div class="mini-card-top"><span class="mini-icon temp-icon">☀</span><span id="temp-badge" class="badge neutral">Waiting</span></div>
+                <p class="mini-label">Air temperature</p>
+                <div class="mini-value"><span id="temp-val">--</span><span class="unit">°C</span></div>
+                <div class="mini-meter"><span class="meter-fill temp-meter" id="temp-meter-fill"></span></div>
+                <p class="mini-foot">Auto fan &gt; <span id="thresh-temp-label">30</span>°C</p>
+                <svg class="gauge gauge-hidden" viewBox="0 0 120 75" aria-hidden="true"><path class="gauge-track" d="M 15 65 A 45 45 0 0 1 105 65" /><path id="temp-arc" class="gauge-fill temp" d="M 15 65 A 45 45 0 0 1 105 65" /></svg>
+              </article>
+
+              <article class="sensor-card" id="card-moisture">
+                <div class="mini-card-top"><span class="mini-icon moisture-icon">◉</span><span id="moisture-badge" class="badge neutral">Waiting</span></div>
+                <p class="mini-label">Soil moisture</p>
+                <div class="mini-value"><span id="moisture-val">--</span><span class="unit">%</span></div>
+                <div class="mini-meter"><span class="meter-fill moisture-meter" id="moisture-meter-fill"></span></div>
+                <p class="mini-foot">Auto pump &lt; <span id="thresh-moisture-label">35</span>%</p>
+                <svg class="gauge gauge-hidden" viewBox="0 0 120 75" aria-hidden="true"><path class="gauge-track" d="M 15 65 A 45 45 0 0 1 105 65" /><path id="moisture-arc" class="gauge-fill moisture" d="M 15 65 A 45 45 0 0 1 105 65" /></svg>
+              </article>
+
+              <article class="sensor-card" id="card-humidity">
+                <div class="mini-card-top"><span class="mini-icon humidity-icon">◌</span><span id="humidity-badge" class="badge neutral">Waiting</span></div>
+                <p class="mini-label">Air humidity</p>
+                <div class="mini-value"><span id="humidity-val">--</span><span class="unit">%</span></div>
+                <div class="mini-meter"><span class="meter-fill humidity-meter" id="humidity-meter-fill"></span></div>
+                <p class="mini-foot">Auto fan &gt; <span id="thresh-humidity-label">85</span>%</p>
+                <svg class="gauge gauge-hidden" viewBox="0 0 120 75" aria-hidden="true"><path class="gauge-track" d="M 15 65 A 45 45 0 0 1 105 65" /><path id="humidity-arc" class="gauge-fill humidity" d="M 15 65 A 45 45 0 0 1 105 65" /></svg>
+              </article>
+
+              <article class="sensor-summary-card">
+                <span class="summary-symbol" aria-hidden="true">✦</span>
+                <p class="mini-label">Plant environment</p>
+                <strong>Smart care</strong>
+                <span class="summary-note">Sensor-based monitoring</span>
+              </article>
+            </div>
+            <p class="panel-note"><span aria-hidden="true">ⓘ</span> Sensor values update when data is received from the ESP32.</p>
+          </section>
+
+          <section class="card alerts-panel" aria-label="System alerts">
+            <div class="card-header">
+              <div>
+                <p class="eyebrow">SYSTEM HEALTH</p>
+                <h2>Alerts <span id="alert-count" class="count-pill">0</span></h2>
+              </div>
+              <span class="muted small">Live status</span>
+            </div>
+            <ul id="alerts-list" class="alerts-list" aria-live="polite">
+              <li class="alert-row neutral-alert"><span class="alert-symbol">○</span><span>Waiting for sensor data</span><small>INFO</small></li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- Center column: greenhouse image feature -->
+        <section class="greenhouse-feature" aria-label="Greenhouse zone summary">
+          <img class="greenhouse-image" src="assets/greenhouse-hero.jpg" alt="Glass greenhouse filled with green plants and a solar panel" />
+          <div class="feature-shade"></div>
+          <div class="feature-topline">
+            <span class="feature-tag"><span class="feature-dot"></span> GREENHOUSE ZONE 01</span>
+            <span class="feature-tag feature-tag-muted">ENVIRONMENT MONITORING</span>
+          </div>
+          <div class="feature-content">
+            <p class="feature-kicker">GROW WITH CONFIDENCE</p>
+            <h2>Smart Greenhouse</h2>
+            <p class="feature-description">A connected space for healthier plants, balanced conditions and intelligent care.</p>
+            <div class="feature-chips">
+              <span>✦ ESP32 sensor node</span>
+              <span>◉ Automatic monitoring</span>
+            </div>
+          </div>
+          <div class="feature-footer">
+            <div>
+              <span class="feature-footer-label">PLANT ZONE</span>
+              <strong>Indoor Greenhouse</strong>
+            </div>
+            <div>
+              <span class="feature-footer-label">CONTROL PROFILE</span>
+              <strong id="feature-mode-label">Auto mode</strong>
+            </div>
+            <div>
+              <span class="feature-footer-label">DEVICE</span>
+              <strong id="feature-device-label">ESP32 node</strong>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right column: analytics and actuator summary -->
+        <div class="right-column" id="analytics">
+          <section class="card analytics-panel">
+            <div class="card-header analytics-heading">
+              <div>
+                <p class="eyebrow">GROWTH METRICS</p>
+                <h2>Sensor Trends</h2>
+              </div>
+              <span class="chart-period">LIVE</span>
+            </div>
+            <div class="trend-legend legend">
+              <span><i class="swatch moisture"></i>Soil</span>
+              <span><i class="swatch temp"></i>Temp.</span>
+              <span><i class="swatch humidity"></i>Humidity</span>
+            </div>
+            <div class="chart-container">
+              <svg id="history-chart" viewBox="0 0 800 220" preserveAspectRatio="none" aria-label="Telemetry history chart"></svg>
+              <p id="chart-empty" class="chart-empty">Waiting for telemetry history…</p>
+            </div>
+            <p class="chart-footnote">Trend lines are based on readings stored by your server.</p>
+          </section>
+
+          <section class="card actuator-summary" aria-label="Actuator status summary">
+            <div class="card-header">
+              <div>
+                <p class="eyebrow">CLIMATE SUPPORT</p>
+                <h2>Equipment Status</h2>
+              </div>
+              <span class="muted small">Relay outputs</span>
+            </div>
+            <div class="equipment-row">
+              <span class="equipment-icon pump-icon">💧</span>
+              <div class="equipment-copy"><strong>Water pump</strong><span>Relay channel 1</span></div>
+              <span id="pump-status-text" class="equipment-state">OFF · Standby</span>
+            </div>
+            <div class="equipment-row">
+              <span class="equipment-icon fan-icon">✺</span>
+              <div class="equipment-copy"><strong>Ventilation fan</strong><span>Relay channel 2</span></div>
+              <span id="fan-status-text" class="equipment-state">OFF · Standby</span>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- Controls and thresholds remain connected to the original API -->
+      <section class="operations-grid" id="monitoring">
+        <article class="card controls-card">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">REMOTE MANAGEMENT</p>
+              <h2>Online Controls</h2>
+            </div>
+            <span id="mode-pill" class="badge info">AUTO MODE</span>
+          </div>
+          <div class="control-list">
+            <div class="control-item mode-control-item">
+              <div>
+                <div class="control-name">Operation Mode</div>
+                <div class="control-desc">Auto follows thresholds; Manual allows direct control.</div>
+              </div>
+              <div class="segmented" role="group" aria-label="Operation Mode">
+                <button id="mode-auto-btn" type="button" class="seg-btn active">Auto</button>
+                <button id="mode-manual-btn" type="button" class="seg-btn">Manual</button>
+              </div>
+            </div>
+            <div class="control-item">
+              <div>
+                <div class="control-name">💧 Water Pump (Relay CH1)</div>
+                <div class="control-desc">Manual switching is available in Manual mode.</div>
+              </div>
+              <label class="switch" aria-label="Water pump toggle">
+                <input id="pump-toggle" type="checkbox" />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <div class="control-item">
+              <div>
+                <div class="control-name">🌀 Cooling / Ventilation Fan (Relay CH2)</div>
+                <div class="control-desc">Manual switching is available in Manual mode.</div>
+              </div>
+              <label class="switch" aria-label="Ventilation fan toggle">
+                <input id="fan-toggle" type="checkbox" />
+                <span class="slider"></span>
+              </label>
+            </div>
+          </div>
+        </article>
+
+        <article class="card thresholds-card">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">AUTOMATION SETTINGS</p>
+              <h2>Automation Thresholds</h2>
+            </div>
+            <span class="muted small">Applied in Auto Mode</span>
+          </div>
+          <form id="thresholds-form" class="thresholds-form">
+            <div class="field-inline">
+              <label for="input-soil-low">Pump ON below Soil Moisture (%)</label>
+              <input id="input-soil-low" type="number" min="5" max="95" step="1" required />
+            </div>
+            <div class="field-inline">
+              <label for="input-temp-high">Fan ON above Temperature (°C)</label>
+              <input id="input-temp-high" type="number" min="10" max="60" step="0.5" required />
+            </div>
+            <div class="field-inline">
+              <label for="input-humidity-high">Fan ON above Humidity (%)</label>
+              <input id="input-humidity-high" type="number" min="20" max="99" step="1" required />
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Save Thresholds <span aria-hidden="true">→</span></button>
+              <span id="threshold-saved-msg" class="muted small" role="status"></span>
+            </div>
+          </form>
+        </article>
+      </section>
+
+      <footer class="dashboard-footer">
+        <span>🌿 Smart Plant &amp; Greenhouse Monitoring System</span>
+        <span>Live values are supplied by your ESP32 or the built-in simulator.</span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

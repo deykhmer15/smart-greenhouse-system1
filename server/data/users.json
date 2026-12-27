@@ -1,0 +1,8 @@
+{
+  "admin": {
+    "username": "admin",
+    "passwordHash": "5f1e4fab103a5d50ea688cd36dd30605:ee9ac2d844b61ba3ca422883ff177ecb067bfd81e1a97ecff47aa92f14092e89ac6c209fb17a686c73e1a6bff7017799a886b2ca07d81b97da83a2dfe0d63710",
+    "role": "admin",
+    "createdAt": "2026-12-17T06:16:59.242Z"
+  }
+}

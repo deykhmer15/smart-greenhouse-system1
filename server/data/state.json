@@ -1,0 +1,504 @@
+{
+  "telemetry": {
+    "soilMoisture": 37,
+    "temperature": 29.8,
+    "humidity": 54
+  },
+  "lastUpdate": "2026-12-24T06:59:34.962Z",
+  "controls": {
+    "mode": "auto",
+    "pump": false,
+    "fan": false
+  },
+  "thresholds": {
+    "soilMoistureLow": 35,
+    "tempHigh": 30,
+    "humidityHigh": 85
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-24T06:56:37.269Z",
+      "soilMoisture": 36.9,
+      "temperature": 30,
+      "humidity": 56.1,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:56:40.274Z",
+      "soilMoisture": 36.5,
+      "temperature": 30.2,
+      "humidity": 56.2,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:56:43.282Z",
+      "soilMoisture": 36.1,
+      "temperature": 29.9,
+      "humidity": 55.8,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:56:46.306Z",
+      "soilMoisture": 35.7,
+      "temperature": 30.1,
+      "humidity": 55.9,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:56:49.313Z",
+      "soilMoisture": 35.4,
+      "temperature": 29.8,
+      "humidity": 55.5,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:56:52.327Z",
+      "soilMoisture": 35.1,
+      "temperature": 30,
+      "humidity": 55.4,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:56:55.340Z",
+      "soilMoisture": 34.7,
+      "temperature": 30.1,
+      "humidity": 55.4,
+      "pump": true,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:56:58.347Z",
+      "soilMoisture": 37.1,
+      "temperature": 29.8,
+      "humidity": 55.7,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:01.359Z",
+      "soilMoisture": 36.7,
+      "temperature": 29.9,
+      "humidity": 55.7,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:04.374Z",
+      "soilMoisture": 36.4,
+      "temperature": 30,
+      "humidity": 55.8,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:07.387Z",
+      "soilMoisture": 35.9,
+      "temperature": 30.2,
+      "humidity": 55.7,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:57:10.400Z",
+      "soilMoisture": 35.6,
+      "temperature": 29.9,
+      "humidity": 55.2,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:13.415Z",
+      "soilMoisture": 35.3,
+      "temperature": 30.1,
+      "humidity": 55.4,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:57:16.418Z",
+      "soilMoisture": 34.8,
+      "temperature": 29.8,
+      "humidity": 54.8,
+      "pump": true,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:19.433Z",
+      "soilMoisture": 37.2,
+      "temperature": 30,
+      "humidity": 55.5,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:22.440Z",
+      "soilMoisture": 36.8,
+      "temperature": 30.2,
+      "humidity": 55.4,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:57:25.452Z",
+      "soilMoisture": 36.5,
+      "temperature": 29.9,
+      "humidity": 54.8,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:28.454Z",
+      "soilMoisture": 36,
+      "temperature": 30,
+      "humidity": 54.9,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:31.467Z",
+      "soilMoisture": 35.5,
+      "temperature": 30.2,
+      "humidity": 54.9,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:57:34.480Z",
+      "soilMoisture": 35,
+      "temperature": 29.9,
+      "humidity": 54.4,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:37.485Z",
+      "soilMoisture": 34.6,
+      "temperature": 30.1,
+      "humidity": 54.3,
+      "pump": true,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:57:40.499Z",
+      "soilMoisture": 37,
+      "temperature": 29.8,
+      "humidity": 54.4,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:43.514Z",
+      "soilMoisture": 36.5,
+      "temperature": 30,
+      "humidity": 54.5,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:46.521Z",
+      "soilMoisture": 35.9,
+      "temperature": 30.1,
+      "humidity": 54.7,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:57:49.530Z",
+      "soilMoisture": 35.4,
+      "temperature": 29.8,
+      "humidity": 54.3,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:52.547Z",
+      "soilMoisture": 35.1,
+      "temperature": 29.9,
+      "humidity": 54.5,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:55.562Z",
+      "soilMoisture": 34.8,
+      "temperature": 30,
+      "humidity": 54.5,
+      "pump": true,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:57:58.562Z",
+      "soilMoisture": 37.2,
+      "temperature": 30.1,
+      "humidity": 55.2,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:58:01.594Z",
+      "soilMoisture": 36.8,
+      "temperature": 29.8,
+      "humidity": 54.7,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:04.610Z",
+      "soilMoisture": 36.3,
+      "temperature": 30,
+      "humidity": 54.8,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:07.617Z",
+      "soilMoisture": 35.8,
+      "temperature": 30.2,
+      "humidity": 54.9,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:58:10.621Z",
+      "soilMoisture": 35.5,
+      "temperature": 29.9,
+      "humidity": 54.4,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:13.658Z",
+      "soilMoisture": 34.9,
+      "temperature": 30,
+      "humidity": 54.4,
+      "pump": true,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:16.667Z",
+      "soilMoisture": 37.3,
+      "temperature": 30.1,
+      "humidity": 55.2,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:58:19.677Z",
+      "soilMoisture": 36.8,
+      "temperature": 29.8,
+      "humidity": 54.8,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:22.691Z",
+      "soilMoisture": 36.5,
+      "temperature": 30,
+      "humidity": 54.9,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:25.702Z",
+      "soilMoisture": 36,
+      "temperature": 30.1,
+      "humidity": 54.8,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:58:28.717Z",
+      "soilMoisture": 35.7,
+      "temperature": 29.8,
+      "humidity": 54.2,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:31.744Z",
+      "soilMoisture": 35.3,
+      "temperature": 30,
+      "humidity": 54.3,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:34.766Z",
+      "soilMoisture": 34.8,
+      "temperature": 30.1,
+      "humidity": 54.5,
+      "pump": true,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:58:37.776Z",
+      "soilMoisture": 37.2,
+      "temperature": 29.8,
+      "humidity": 54.8,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:40.777Z",
+      "soilMoisture": 36.8,
+      "temperature": 30,
+      "humidity": 54.7,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:43.790Z",
+      "soilMoisture": 36.5,
+      "temperature": 30.1,
+      "humidity": 54.6,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:58:46.790Z",
+      "soilMoisture": 36,
+      "temperature": 29.8,
+      "humidity": 54,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:49.805Z",
+      "soilMoisture": 35.6,
+      "temperature": 29.9,
+      "humidity": 54.1,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:52.816Z",
+      "soilMoisture": 35.3,
+      "temperature": 30,
+      "humidity": 54.2,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:58:55.833Z",
+      "soilMoisture": 34.7,
+      "temperature": 30.2,
+      "humidity": 54.1,
+      "pump": true,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:58:58.840Z",
+      "soilMoisture": 37.1,
+      "temperature": 29.9,
+      "humidity": 54.3,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:59:01.845Z",
+      "soilMoisture": 36.5,
+      "temperature": 30.1,
+      "humidity": 54.3,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:59:04.858Z",
+      "soilMoisture": 36,
+      "temperature": 29.8,
+      "humidity": 53.7,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:59:07.870Z",
+      "soilMoisture": 35.5,
+      "temperature": 30,
+      "humidity": 53.8,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:59:10.880Z",
+      "soilMoisture": 34.9,
+      "temperature": 30.1,
+      "humidity": 54,
+      "pump": true,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:59:13.882Z",
+      "soilMoisture": 37.3,
+      "temperature": 29.8,
+      "humidity": 54.2,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:59:16.884Z",
+      "soilMoisture": 37,
+      "temperature": 29.9,
+      "humidity": 54.3,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:59:19.895Z",
+      "soilMoisture": 36.4,
+      "temperature": 30,
+      "humidity": 54.4,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:59:22.911Z",
+      "soilMoisture": 35.8,
+      "temperature": 30.1,
+      "humidity": 54.3,
+      "pump": false,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:59:25.924Z",
+      "soilMoisture": 35.5,
+      "temperature": 29.8,
+      "humidity": 53.7,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:59:28.937Z",
+      "soilMoisture": 35.2,
+      "temperature": 30,
+      "humidity": 53.8,
+      "pump": false,
+      "fan": false
+    },
+    {
+      "timestamp": "2026-12-24T06:59:31.950Z",
+      "soilMoisture": 34.6,
+      "temperature": 30.1,
+      "humidity": 53.8,
+      "pump": true,
+      "fan": true
+    },
+    {
+      "timestamp": "2026-12-24T06:59:34.962Z",
+      "soilMoisture": 37,
+      "temperature": 29.8,
+      "humidity": 54,
+      "pump": false,
+      "fan": false
+    }
+  ],
+  "deviceInfo": {
+    "id": "esp32-simulator",
+    "ip": "127.0.0.1 (sim)"
+  }
+}
